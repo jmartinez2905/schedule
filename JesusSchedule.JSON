@@ -1,0 +1,42 @@
+[
+    
+{        "className": "Financial Literacy",
+        "teacherName": "Mr. Erbig",
+        "roomNumber": "E115",
+        "period": "1",
+        "subject": "Business"
+    },
+    
+    
+{        "className": "Work Based Learning",
+        "teacherName": "Mrs. Gioredana",
+        "roomNumber": "D105",
+        "period": "2",
+        "subject": "Business"},
+    
+
+    
+{        "className": "Honors NJIT Advanced Website development",
+        "teacherName": "Mrs. Herbert",
+        "roomNumber": "B114",
+        "period": "3",
+        "subject": "Computer Science"},
+    
+
+    
+{        "className": "English 4",
+        "teacherName": "Mr. Giblin",
+        "roomNumber": "E101",
+        "period": "4",
+        "subject": "English"},
+    
+
+    
+{        "className": "Physical Education 4",
+        "teacherName": "Mrs. Hastings",
+        "roomNumber": "Gym",
+        "period": "7",
+        "subject": "Gym"}
+    
+
+]

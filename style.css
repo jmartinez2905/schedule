@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: rgb(92, 84, 84);
+}
+
+h1 {
+    text-align: center;
+}
+
+select {
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#schedule {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.classCard {
+    background: #c0b0b0;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
